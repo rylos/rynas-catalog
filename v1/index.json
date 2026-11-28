@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 55,
-  "published": "2026-11-28T01:44:47Z",
-  "expires": "2026-12-28T01:44:47Z",
+  "serial": 56,
+  "published": "2026-11-28T17:35:46Z",
+  "expires": "2026-12-28T17:35:46Z",
   "archive": {
-    "url": "apps-55.tar.zst",
-    "sha256": "103ce23e68e66f87ca8192b59c73b4326e9135bf681a97ad244e55fcefd7bad8",
-    "size": 76491
+    "url": "apps-56.tar.zst",
+    "sha256": "d19f780fade87977f7ea2bdae18e0c946583695d3c94618d25785fce67d05e24",
+    "size": 76492
   },
   "apps": [
     {
@@ -41,7 +41,7 @@
     },
     {
       "id": "dockhand",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "min_rynas": "0.9.21"
     },
     {
