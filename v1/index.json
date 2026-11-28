@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "serial": 56,
-  "published": "2026-11-28T17:35:46Z",
-  "expires": "2026-12-28T17:35:46Z",
+  "serial": 57,
+  "published": "2026-11-28T23:43:57Z",
+  "expires": "2026-12-28T23:43:57Z",
   "archive": {
-    "url": "apps-56.tar.zst",
-    "sha256": "d19f780fade87977f7ea2bdae18e0c946583695d3c94618d25785fce67d05e24",
+    "url": "apps-57.tar.zst",
+    "sha256": "0d1460b1cf3aa88330c63754e3d9ff2953ca13ac7d0775c0d269cd98d91ee927",
     "size": 76492
   },
   "apps": [
@@ -66,7 +66,7 @@
     },
     {
       "id": "jdownloader",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "min_rynas": "0.9.21"
     },
     {
