@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 62,
-  "published": "2026-12-01T05:51:26Z",
-  "expires": "2026-12-31T05:51:26Z",
+  "serial": 63,
+  "published": "2026-12-02T02:35:42Z",
+  "expires": "2027-01-01T02:35:42Z",
   "archive": {
-    "url": "apps-62.tar.zst",
-    "sha256": "75de3ec3dab96c1b777ec0a628bb6ee9e55e1eb8442c90267750efaef38506a8",
-    "size": 76494
+    "url": "apps-63.tar.zst",
+    "sha256": "d8a3e2f46406b0a629d649895ca6a8f2f5b848586a7896b5e87980e072427086",
+    "size": 76477
   },
   "apps": [
     {
@@ -86,7 +86,7 @@
     },
     {
       "id": "navidrome",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "min_rynas": "0.9.21"
     },
     {
