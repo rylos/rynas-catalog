@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "serial": 64,
-  "published": "2026-12-03T02:21:32Z",
-  "expires": "2027-01-02T02:21:32Z",
+  "serial": 65,
+  "published": "2026-12-03T02:22:37Z",
+  "expires": "2027-01-02T02:22:37Z",
   "archive": {
-    "url": "apps-64.tar.zst",
-    "sha256": "6028da06544b308fb9b32de9a9a504d7e55ae69baa077dcca28cee02fe3fa2b8",
-    "size": 76482
+    "url": "apps-65.tar.zst",
+    "sha256": "6b03290008750474ff51360405efd28297b6b9d844e4d14026c949f3a0d0d857",
+    "size": 76537
   },
   "apps": [
     {
       "id": "actual-budget",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "min_rynas": "0.9.21"
     },
     {
