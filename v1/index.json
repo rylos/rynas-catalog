@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "serial": 67,
-  "published": "2026-12-04T14:56:34Z",
-  "expires": "2027-01-03T14:56:34Z",
+  "serial": 68,
+  "published": "2026-12-04T19:49:10Z",
+  "expires": "2027-01-03T19:49:10Z",
   "archive": {
-    "url": "apps-67.tar.zst",
-    "sha256": "b0cc7f2c2417cdfcc5f4f25166d62faebb344c8e6881a92ac14cd4344d7ca59d",
-    "size": 76518
+    "url": "apps-68.tar.zst",
+    "sha256": "4c5987f4e2001377530ce5d560dbc2b6f6cad895d38551844a1c7c01c63c5fca",
+    "size": 76574
   },
   "apps": [
     {
       "id": "actual-budget",
       "version": "1.0.1",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "adguard-home",
@@ -32,27 +32,27 @@
     {
       "id": "cloudflared",
       "version": "1.0.2",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "dockge",
       "version": "1.0.0",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "dockhand",
       "version": "1.0.4",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "forgejo",
       "version": "1.0.2",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "frigate",
       "version": "1.0.2",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "home-assistant",
@@ -67,7 +67,7 @@
     {
       "id": "jdownloader",
       "version": "1.0.2",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "jellyfin",
@@ -77,7 +77,7 @@
     {
       "id": "mealie",
       "version": "1.0.2",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "mosquitto",
@@ -97,7 +97,7 @@
     {
       "id": "nginx-proxy-manager",
       "version": "1.0.2",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "paperless-ngx",
@@ -107,22 +107,22 @@
     {
       "id": "pigallery2",
       "version": "2.0.0",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "pocket-id",
       "version": "1.0.1",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "portainer-ce",
       "version": "1.0.1",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "stirling-pdf",
       "version": "1.0.2",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.64"
     },
     {
       "id": "syncthing",
