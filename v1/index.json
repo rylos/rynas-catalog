@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 68,
-  "published": "2026-12-04T19:49:10Z",
-  "expires": "2027-01-03T19:49:10Z",
+  "serial": 69,
+  "published": "2026-12-04T22:26:45Z",
+  "expires": "2027-01-03T22:26:45Z",
   "archive": {
-    "url": "apps-68.tar.zst",
-    "sha256": "4c5987f4e2001377530ce5d560dbc2b6f6cad895d38551844a1c7c01c63c5fca",
-    "size": 76574
+    "url": "apps-69.tar.zst",
+    "sha256": "ae25aa96cac524999eae30f156e5ad29dc016dbebc99d69f10a03804e2bb222c",
+    "size": 76570
   },
   "apps": [
     {
@@ -71,7 +71,7 @@
     },
     {
       "id": "jellyfin",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "min_rynas": "0.9.21"
     },
     {
