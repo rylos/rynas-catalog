@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 73,
-  "published": "2026-12-07T08:25:49Z",
-  "expires": "2027-01-06T08:25:49Z",
+  "serial": 74,
+  "published": "2026-12-07T17:32:00Z",
+  "expires": "2027-01-06T17:32:00Z",
   "archive": {
-    "url": "apps-73.tar.zst",
-    "sha256": "a2ccf20272d963db61cd45174eaeb9437048f3d07d3b08e70a8ad909f5c6c184",
-    "size": 76532
+    "url": "apps-74.tar.zst",
+    "sha256": "c2c91c41758f3babdb9edfb7efc0fecaff7eee7da94821950618b2c254d3f60a",
+    "size": 76559
   },
   "apps": [
     {
