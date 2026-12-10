@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 79,
-  "published": "2026-12-10T18:16:50Z",
-  "expires": "2027-01-09T18:16:50Z",
+  "serial": 80,
+  "published": "2026-12-10T18:18:03Z",
+  "expires": "2027-01-09T18:18:03Z",
   "archive": {
-    "url": "apps-79.tar.zst",
-    "sha256": "6ec715fe26ffef34d13af183e5dc8c8149f937b94ad6d5c7e8eca48cc4358278",
-    "size": 76579
+    "url": "apps-80.tar.zst",
+    "sha256": "94158eb420ac5fc281d19a68678e410dd1b1d21cdf2c3d8a4e8d53f49b189ade",
+    "size": 76562
   },
   "apps": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "id": "adguard-home",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "min_rynas": "0.9.21"
     },
     {
