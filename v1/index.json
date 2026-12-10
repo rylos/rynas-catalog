@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 78,
-  "published": "2026-12-10T03:07:05Z",
-  "expires": "2027-01-09T03:07:05Z",
+  "serial": 79,
+  "published": "2026-12-10T18:16:50Z",
+  "expires": "2027-01-09T18:16:50Z",
   "archive": {
-    "url": "apps-78.tar.zst",
-    "sha256": "75f9328ba064116a07388ef000ea977cedbccfe9d7a2d4a906322cd581527bb8",
-    "size": 76563
+    "url": "apps-79.tar.zst",
+    "sha256": "6ec715fe26ffef34d13af183e5dc8c8149f937b94ad6d5c7e8eca48cc4358278",
+    "size": 76579
   },
   "apps": [
     {
@@ -116,7 +116,7 @@
     },
     {
       "id": "portainer-ce",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "min_rynas": "0.9.64"
     },
     {
