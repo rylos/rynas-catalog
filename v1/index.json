@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 80,
-  "published": "2026-12-10T18:18:03Z",
-  "expires": "2027-01-09T18:18:03Z",
+  "serial": 81,
+  "published": "2026-12-11T09:18:09Z",
+  "expires": "2027-01-10T09:18:09Z",
   "archive": {
-    "url": "apps-80.tar.zst",
-    "sha256": "94158eb420ac5fc281d19a68678e410dd1b1d21cdf2c3d8a4e8d53f49b189ade",
-    "size": 76562
+    "url": "apps-81.tar.zst",
+    "sha256": "e6f4d444139ece3e164a90b2e7f0e277ebfc0ce8f67a3d347184869fd79f6763",
+    "size": 76558
   },
   "apps": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "id": "forgejo",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "min_rynas": "0.9.64"
     },
     {
