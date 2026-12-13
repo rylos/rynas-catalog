@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 85,
-  "published": "2026-12-12T18:18:45Z",
-  "expires": "2027-01-11T18:18:45Z",
+  "serial": 86,
+  "published": "2026-12-13T07:38:21Z",
+  "expires": "2027-01-12T07:38:21Z",
   "archive": {
-    "url": "apps-85.tar.zst",
-    "sha256": "65b970b52a10c0d7e727d90d6d44d42dec9ec35b7df85840f700db06fb35c254",
-    "size": 76574
+    "url": "apps-86.tar.zst",
+    "sha256": "f96472098af5a4127551903e5f187a289f7540a909b944457994b077e80de7c3",
+    "size": 76564
   },
   "apps": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "id": "immich",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "min_rynas": "0.9.21"
     },
     {
@@ -101,7 +101,7 @@
     },
     {
       "id": "paperless-ngx",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "min_rynas": "0.9.21"
     },
     {
