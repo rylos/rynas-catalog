@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 91,
-  "published": "2026-12-14T19:20:15Z",
-  "expires": "2027-01-13T19:20:15Z",
+  "serial": 92,
+  "published": "2026-12-14T19:21:33Z",
+  "expires": "2027-01-13T19:21:33Z",
   "archive": {
-    "url": "apps-91.tar.zst",
-    "sha256": "78c3609011599382fcaa0c2782b5b9e649829766dc738c39cef11dbdfbb8a3ce",
-    "size": 76637
+    "url": "apps-92.tar.zst",
+    "sha256": "5743077ef334f85750f064243eeee575fe17c5712dcfb98622d0a9a5cc3211bd",
+    "size": 76622
   },
   "apps": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "id": "mealie",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "min_rynas": "0.9.64"
     },
     {
