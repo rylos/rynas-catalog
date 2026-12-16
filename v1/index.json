@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 93,
-  "published": "2026-12-14T23:23:15Z",
-  "expires": "2027-01-13T23:23:15Z",
+  "serial": 94,
+  "published": "2026-12-16T07:20:25Z",
+  "expires": "2027-01-15T07:20:25Z",
   "archive": {
-    "url": "apps-93.tar.zst",
-    "sha256": "517450bd097b53c63ae6b6171449419a8be180c0f2c1a3cb0599e0ad04394310",
-    "size": 76585
+    "url": "apps-94.tar.zst",
+    "sha256": "58bc4922cd70e52cfd5f4f42e331fb2415633c42f5be6a49e17206c093ddcf1e",
+    "size": 76625
   },
   "apps": [
     {
@@ -56,7 +56,7 @@
     },
     {
       "id": "home-assistant",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "min_rynas": "0.9.21"
     },
     {
