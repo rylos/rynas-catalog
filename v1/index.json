@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 95,
-  "published": "2026-12-16T08:37:22Z",
-  "expires": "2027-01-15T08:37:22Z",
+  "serial": 96,
+  "published": "2026-12-16T08:38:20Z",
+  "expires": "2027-01-15T08:38:20Z",
   "archive": {
-    "url": "apps-95.tar.zst",
-    "sha256": "b5e0383552b9e2a28116194e3339fadfcf07b4716f03905968bfcd8b4e8781fa",
-    "size": 76631
+    "url": "apps-96.tar.zst",
+    "sha256": "56f384d7754808a567295dbe1d42209fa4d42d32182b648ac88e73a170693102",
+    "size": 76635
   },
   "apps": [
     {
@@ -121,7 +121,7 @@
     },
     {
       "id": "stirling-pdf",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "min_rynas": "0.9.64"
     },
     {
