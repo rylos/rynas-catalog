@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 99,
-  "published": "2026-12-17T09:54:46Z",
-  "expires": "2027-01-16T09:54:46Z",
+  "serial": 100,
+  "published": "2026-12-17T17:58:04Z",
+  "expires": "2027-01-16T17:58:04Z",
   "archive": {
-    "url": "apps-99.tar.zst",
-    "sha256": "aa5c4108c3a2d897c4ae4c5009f3bde0df84d16714725140d1e908e13d0e78d6",
-    "size": 76623
+    "url": "apps-100.tar.zst",
+    "sha256": "ee1029caa026ec1238d5306e97b35864004fe0d909f14339af78f5c8438746ae",
+    "size": 76596
   },
   "apps": [
     {
@@ -101,7 +101,7 @@
     },
     {
       "id": "paperless-ngx",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "min_rynas": "0.9.21"
     },
     {
