@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 104,
-  "published": "2026-12-18T07:58:10Z",
-  "expires": "2027-01-17T07:58:10Z",
+  "serial": 105,
+  "published": "2026-12-18T08:36:34Z",
+  "expires": "2027-01-17T08:36:34Z",
   "archive": {
-    "url": "apps-104.tar.zst",
-    "sha256": "bbdbefeb25909c02cb93c5a9890d9c102c35509d062154ea13fe2b98f8bfd2bb",
-    "size": 44712
+    "url": "apps-105.tar.zst",
+    "sha256": "36bacc0bd088760333b7f3ceaa19f1a0b24499c14ba89a24bee4ef4d3f2c28cd",
+    "size": 44716
   },
   "apps": [
     {
@@ -66,7 +66,7 @@
     },
     {
       "id": "syncthing",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "min_rynas": "0.9.21"
     },
     {
