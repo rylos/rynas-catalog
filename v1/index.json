@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 106,
-  "published": "2026-12-18T12:49:20Z",
-  "expires": "2027-01-17T12:49:20Z",
+  "serial": 107,
+  "published": "2026-12-18T12:50:14Z",
+  "expires": "2027-01-17T12:50:14Z",
   "archive": {
-    "url": "apps-106.tar.zst",
-    "sha256": "bf91deeed0d1efbde73b51f8dce1ac431c7b9ad754bddfdc0803329cbb644a3c",
-    "size": 44715
+    "url": "apps-107.tar.zst",
+    "sha256": "0904fad2938a2949de58d6335508b97877049e6b077669cdc7c0c533b904252c",
+    "size": 44712
   },
   "apps": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "id": "arcane",
-      "version": "2.0.5",
+      "version": "2.0.6",
       "min_rynas": "0.9.21"
     },
     {
