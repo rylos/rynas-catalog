@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 105,
-  "published": "2026-12-18T08:36:34Z",
-  "expires": "2027-01-17T08:36:34Z",
+  "serial": 106,
+  "published": "2026-12-18T12:49:20Z",
+  "expires": "2027-01-17T12:49:20Z",
   "archive": {
-    "url": "apps-105.tar.zst",
-    "sha256": "36bacc0bd088760333b7f3ceaa19f1a0b24499c14ba89a24bee4ef4d3f2c28cd",
-    "size": 44716
+    "url": "apps-106.tar.zst",
+    "sha256": "bf91deeed0d1efbde73b51f8dce1ac431c7b9ad754bddfdc0803329cbb644a3c",
+    "size": 44715
   },
   "apps": [
     {
@@ -56,7 +56,7 @@
     },
     {
       "id": "nextcloud",
-      "version": "1.0.17",
+      "version": "1.0.18",
       "min_rynas": "0.9.21"
     },
     {
