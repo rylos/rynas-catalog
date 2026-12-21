@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 109,
-  "published": "2026-12-21T07:30:59Z",
-  "expires": "2027-01-20T07:30:59Z",
+  "serial": 110,
+  "published": "2026-12-21T07:41:46Z",
+  "expires": "2027-01-20T07:41:46Z",
   "archive": {
-    "url": "apps-109.tar.zst",
-    "sha256": "3ab5aa648a434566b484f1213a34851ac383df7fff471b88f4738e2791872a5a",
-    "size": 44707
+    "url": "apps-110.tar.zst",
+    "sha256": "05f2d4af7846d852043670fbeaf016176a8feda8b350b33c882b372b3eaee9ae",
+    "size": 44718
   },
   "apps": [
     {
@@ -21,7 +21,7 @@
     },
     {
       "id": "audiobookshelf",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "min_rynas": "0.9.21"
     },
     {
