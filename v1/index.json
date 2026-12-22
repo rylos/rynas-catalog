@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "serial": 112,
-  "published": "2026-12-22T07:40:37Z",
-  "expires": "2027-01-21T07:40:37Z",
+  "serial": 113,
+  "published": "2026-12-22T07:41:54Z",
+  "expires": "2027-01-21T07:41:54Z",
   "archive": {
-    "url": "apps-112.tar.zst",
-    "sha256": "85d9459af6cd8337928b7aae6906bb137951cb2c5fe90da1c52d1ac1962f30a7",
-    "size": 44706
+    "url": "apps-113.tar.zst",
+    "sha256": "e04cbd23d6873709b0d3d093ef7d9f63bd8cfe37aa4de085180db51635ffc1b7",
+    "size": 44712
   },
   "apps": [
     {
       "id": "adguard-home",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "min_rynas": "0.9.21"
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "immich",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "min_rynas": "0.9.21"
     },
     {
