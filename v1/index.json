@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 114,
-  "published": "2026-12-22T07:44:01Z",
-  "expires": "2027-01-21T07:44:01Z",
+  "serial": 115,
+  "published": "2026-12-22T07:45:15Z",
+  "expires": "2027-01-21T07:45:15Z",
   "archive": {
-    "url": "apps-114.tar.zst",
-    "sha256": "bb9fa87d11e07ee965d37ae60ce6d22bbba714168a2c08dcb507b71dc8906f5a",
-    "size": 44708
+    "url": "apps-115.tar.zst",
+    "sha256": "0ddd3632f9878d7ce76a574d4dfded181cb69d1baafe7949166d5bf61f14ffff",
+    "size": 44711
   },
   "apps": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "id": "immich",
-      "version": "1.1.6",
+      "version": "1.1.7",
       "min_rynas": "0.9.21"
     },
     {
