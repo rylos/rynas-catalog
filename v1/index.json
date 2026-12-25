@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 118,
-  "published": "2026-12-25T18:59:20Z",
-  "expires": "2027-01-24T18:59:20Z",
+  "serial": 119,
+  "published": "2026-12-25T23:37:39Z",
+  "expires": "2027-01-24T23:37:39Z",
   "archive": {
-    "url": "apps-118.tar.zst",
-    "sha256": "e74f67b653b8c6aaa68730f2f6f99b7dc9dd2e3b44fa6450392b4c4b8e5c87ae",
-    "size": 44713
+    "url": "apps-119.tar.zst",
+    "sha256": "45e35117ba1cc61857741560e391c2cd3e0a000aa36dc49e98d093932416dfb9",
+    "size": 44717
   },
   "apps": [
     {
@@ -17,12 +17,12 @@
     {
       "id": "arcane",
       "version": "2.0.8",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.84"
     },
     {
       "id": "audiobookshelf",
       "version": "1.0.4",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.84"
     },
     {
       "id": "frigate",
@@ -37,7 +37,7 @@
     {
       "id": "immich",
       "version": "1.1.7",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.84"
     },
     {
       "id": "jellyfin",
@@ -52,17 +52,17 @@
     {
       "id": "navidrome",
       "version": "1.0.3",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.84"
     },
     {
       "id": "nextcloud",
       "version": "1.0.19",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.84"
     },
     {
       "id": "paperless-ngx",
       "version": "1.0.18",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.84"
     },
     {
       "id": "syncthing",
@@ -77,7 +77,7 @@
     {
       "id": "vaultwarden",
       "version": "1.0.1",
-      "min_rynas": "0.9.21"
+      "min_rynas": "0.9.84"
     },
     {
       "id": "zigbee2mqtt",
