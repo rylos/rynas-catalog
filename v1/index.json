@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 124,
-  "published": "2026-12-29T07:40:10Z",
-  "expires": "2027-01-28T07:40:10Z",
+  "serial": 125,
+  "published": "2026-12-30T23:59:43Z",
+  "expires": "2027-01-29T23:59:43Z",
   "archive": {
-    "url": "apps-124.tar.zst",
-    "sha256": "ccc74e214ac7c644af6435bc1c23d2586cc71e100dc47e788c6bf9fe2879c546",
-    "size": 44718
+    "url": "apps-125.tar.zst",
+    "sha256": "8abaeadc2bf3aee91875380d645cf5f195ac775bf86f7be6aecfe749ee2452d4",
+    "size": 44721
   },
   "apps": [
     {
@@ -71,7 +71,7 @@
     },
     {
       "id": "uptime-kuma",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "min_rynas": "0.9.21"
     },
     {
