@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "serial": 126,
-  "published": "2026-12-31T17:31:19Z",
-  "expires": "2027-01-30T17:31:19Z",
+  "serial": 127,
+  "published": "2027-01-02T00:05:31Z",
+  "expires": "2027-02-01T00:05:31Z",
   "archive": {
-    "url": "apps-126.tar.zst",
-    "sha256": "06fe5b699ae0d847c9da0d8477c944389a0258af0141c60253e3fab375717a5b",
-    "size": 44729
+    "url": "apps-127.tar.zst",
+    "sha256": "e48ecceb8ef7d0500e4d5d01b32a635c94d0d22f01f97116e150c22ff7086733",
+    "size": 44735
   },
   "apps": [
     {
@@ -81,7 +81,7 @@
     },
     {
       "id": "zigbee2mqtt",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "min_rynas": "0.9.21"
     }
   ]
